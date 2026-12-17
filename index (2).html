@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#123b35">
+<title>EasyTax | Property Tax, Made Easy</title>
+<style>
+:root{--green:#123b35;--green2:#1f6658;--mint:#e8f4ef;--gold:#f0bd62;--ink:#182824;--muted:#64736e;--paper:#fbfcfa;--line:#e3eae5}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55}
+header{background:var(--green);color:white;padding:18px max(5vw,20px);display:flex;align-items:center;justify-content:space-between;gap:15px;position:sticky;top:0;z-index:5}
+.brand{font-weight:850;font-size:1.25rem;letter-spacing:-.5px}.brand span{color:var(--gold)}nav{display:flex;gap:18px;align-items:center}nav a{color:#e4f0eb;text-decoration:none;font-size:.92rem}.lang{border:1px solid #86a99d;color:white;background:transparent;border-radius:20px;padding:8px 13px;cursor:pointer}
+main{max-width:1080px;margin:auto;padding:0 22px}.hero{margin:28px 0 22px;background:linear-gradient(125deg,#123b35,#287564);color:white;border-radius:24px;padding:clamp(28px,6vw,60px);display:grid;grid-template-columns:1.5fr .8fr;gap:25px;align-items:center;overflow:hidden}
+.eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:.75rem;color:#c3e1d4;font-weight:700}.hero h1{font-size:clamp(2.1rem,5vw,3.8rem);line-height:1.05;letter-spacing:-2px;margin:12px 0}.hero p{color:#e0eee8;max-width:570px}.hero-art{font-size:6rem;text-align:center;filter:drop-shadow(0 15px 15px #071c1855)}.btn{display:inline-block;border:0;border-radius:12px;padding:13px 18px;font-weight:750;text-decoration:none;cursor:pointer;font-size:.95rem}.primary{background:var(--gold);color:#2d2619}.secondary{background:white;color:var(--green);border:1px solid var(--line)}.hero .btn{margin:8px 8px 0 0}
+.notice{background:#fff8e9;border:1px solid #f2dfb9;border-radius:12px;padding:13px 16px;color:#644b20;font-size:.9rem;margin:18px 0 28px}
+section{margin:34px 0}.section-head{margin-bottom:17px}.section-head small{color:var(--green2);font-weight:800;text-transform:uppercase;letter-spacing:1.5px}.section-head h2{font-size:1.8rem;margin:5px 0}.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.tile,.panel,.step{background:white;border:1px solid var(--line);border-radius:17px;padding:20px}.tile .ico{font-size:1.7rem}.tile h3{margin:8px 0 4px}.tile p{margin:0;color:var(--muted);font-size:.92rem}
+.panel{padding:24px}.steps{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}.step{display:flex;gap:13px}.num{flex:0 0 34px;height:34px;border-radius:50%;background:var(--mint);color:var(--green);display:grid;place-items:center;font-weight:850}.step h3{margin:0 0 4px;font-size:1rem}.step p{margin:0;color:var(--muted);font-size:.91rem}
+.tip{background:var(--mint);border-radius:14px;padding:16px 18px;margin-top:14px}.tip strong{color:var(--green)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}.field{width:100%;padding:12px;border:1px solid #ccd8d1;border-radius:10px;font:inherit;margin:8px 0}.qrbox{display:flex;gap:24px;align-items:center;flex-wrap:wrap}.qrbox img{width:170px;height:170px;border:8px solid white;box-shadow:0 2px 14px #0001}.small{font-size:.84rem;color:var(--muted)}
+footer{background:#102f2a;color:#d6e5df;margin-top:50px;padding:28px 22px;text-align:center;font-size:.88rem}
+a{color:var(--green2)}.hidden{display:none!important}
+@media(max-width:720px){header{position:static}nav a{display:none}.hero{grid-template-columns:1fr}.hero-art{display:none}.grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.hero h1{letter-spacing:-1px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">Easy<span>Tax</span> <span style="color:#d8e9e1;font-size:.72rem;font-weight:500">BENGALURU</span></div>
+  <nav><a href="#guide" data-en="Payment guide" data-kn="ಪಾವತಿ ಮಾರ್ಗದರ್ಶಿ">Payment guide</a><a href="#property" data-en="Property ID" data-kn="ಆಸ್ತಿ ಐಡಿ">Property ID</a><a href="#safety" data-en="Safety" data-kn="ಸುರಕ್ಷತೆ">Safety</a></nav>
+  <button class="lang" id="langBtn" onclick="toggleLang()">ಕನ್ನಡ</button>
+</header>
+<main>
+  <div class="hero">
+    <div>
+      <div class="eyebrow" data-en="A simpler way to get started" data-kn="ಸುಲಭವಾಗಿ ಪ್ರಾರಂಭಿಸಿ">A simpler way to get started</div>
+      <h1 data-en="Property Tax,<br>Made Easy." data-kn="ಆಸ್ತಿ ತೆರಿಗೆ,<br>ಇನ್ನಷ್ಟು ಸುಲಭ.">Property Tax,<br>Made Easy.</h1>
+      <p data-en="A friendly, step-by-step guide to help Bengaluru residents find the official property tax portal and understand the online payment process." data-kn="ಬೆಂಗಳೂರು ನಿವಾಸಿಗಳು ಅಧಿಕೃತ ಆಸ್ತಿ ತೆರಿಗೆ ಪೋರ್ಟಲ್ ಹುಡುಕಲು ಮತ್ತು ಆನ್‌ಲೈನ್ ಪಾವತಿ ಪ್ರಕ್ರಿಯೆ ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಸರಳ ಹಂತ-ಹಂತದ ಮಾರ್ಗದರ್ಶಿ.">A friendly, step-by-step guide to help Bengaluru residents find the official property tax portal and understand the online payment process.</p>
+      <a class="btn primary" href="#guide" data-en="Explore the guide ↓" data-kn="ಮಾರ್ಗದರ್ಶಿ ನೋಡಿ ↓">Explore the guide ↓</a>
+      <a class="btn secondary" href="https://bbmptax.karnataka.gov.in/default.aspx" target="_blank" rel="noopener" data-en="Open official portal ↗" data-kn="ಅಧಿಕೃತ ಪೋರ್ಟಲ್ ತೆರೆಯಿರಿ ↗">Open official portal ↗</a>
+    </div>
+    <div class="hero-art" aria-hidden="true">🏡</div>
+  </div>
+  <div class="notice"><strong data-en="Important:" data-kn="ಮುಖ್ಯ ಸೂಚನೆ:">Important:</strong> <span data-en="EasyTax is an independent guidance prototype. Payments happen only on the official Government of Karnataka portal. EasyTax does not collect property details or payment information." data-kn="EasyTax ಒಂದು ಮಾರ್ಗದರ್ಶನ ಮಾದರಿ ಮಾತ್ರ. ಪಾವತಿಗಳನ್ನು ಕರ್ನಾಟಕ ಸರ್ಕಾರದ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲೇ ಮಾಡಿ. EasyTax ಆಸ್ತಿ ಅಥವಾ ಪಾವತಿ ವಿವರಗಳನ್ನು ಸಂಗ್ರಹಿಸುವುದಿಲ್ಲ.">EasyTax is an independent guidance prototype. Payments happen only on the official Government of Karnataka portal. EasyTax does not collect property details or payment information.</span></div>
+
+  <section>
+    <div class="section-head"><small data-en="Start here" data-kn="ಇಲ್ಲಿಂದ ಪ್ರಾರಂಭಿಸಿ">Start here</small><h2 data-en="How can we help?" data-kn="ನಾವು ಹೇಗೆ ಸಹಾಯ ಮಾಡಬಹುದು?">How can we help?</h2><p data-en="Choose a topic to understand the process before visiting the government website." data-kn="ಸರ್ಕಾರದ ವೆಬ್‌ಸೈಟ್‌ಗೆ ಹೋಗುವ ಮೊದಲು ಪ್ರಕ್ರಿಯೆಯನ್ನು ತಿಳಿದುಕೊಳ್ಳಿ.">Choose a topic to understand the process before visiting the government website.</p></div>
+    <div class="grid">
+      <a class="tile" href="#guide" style="text-decoration:none;color:inherit"><div class="ico">🧾</div><h3 data-en="How to pay" data-kn="ಹೇಗೆ ಪಾವತಿಸಬೇಕು">How to pay</h3><p data-en="Follow the online payment journey step by step." data-kn="ಆನ್‌ಲೈನ್ ಪಾವತಿಯ ಹಂತಗಳನ್ನು ಅನುಸರಿಸಿ.">Follow the online payment journey step by step.</p></a>
+      <a class="tile" href="#property" style="text-decoration:none;color:inherit"><div class="ico">🔎</div><h3 data-en="Find your Property ID" data-kn="ಆಸ್ತಿ ಐಡಿ ಹುಡುಕಿ">Find your Property ID</h3><p data-en="Know which details the official portal asks for." data-kn="ಅಧಿಕೃತ ಪೋರ್ಟಲ್ ಕೇಳುವ ವಿವರಗಳನ್ನು ತಿಳಿಯಿರಿ.">Know which details the official portal asks for.</p></a>
+      <a class="tile" href="#safety" style="text-decoration:none;color:inherit"><div class="ico">🛡️</div><h3 data-en="Pay safely" data-kn="ಸುರಕ್ಷಿತ ಪಾವತಿ">Pay safely</h3><p data-en="Check the website and keep your receipt." data-kn="ವೆಬ್‌ಸೈಟ್ ಪರಿಶೀಲಿಸಿ, ರಸೀದಿ ಉಳಿಸಿಕೊಳ್ಳಿ.">Check the website and keep your receipt.</p></a>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="section-head"><small data-en="Payment walkthrough" data-kn="ಪಾವತಿ ಹಂತಗಳು">Payment walkthrough</small><h2 data-en="Your online payment journey" data-kn="ನಿಮ್ಮ ಆನ್‌ಲೈನ್ ಪಾವತಿ ಪ್ರಕ್ರಿಯೆ">Your online payment journey</h2><p data-en="Use this as a guide. The exact screens and options may change on the government portal." data-kn="ಇದನ್ನು ಮಾರ್ಗದರ್ಶಿಯಾಗಿ ಬಳಸಿ. ಸರ್ಕಾರಿ ಪೋರ್ಟಲ್‌ನ ಪರದೆಗಳು ಮತ್ತು ಆಯ್ಕೆಗಳು ಬದಲಾಗಬಹುದು.">Use this as a guide. The exact screens and options may change on the government portal.</p></div>
+    <div class="steps">
+      <div class="step"><div class="num">1</div><div><h3 data-en="Open the official portal" data-kn="ಅಧಿಕೃತ ಪೋರ್ಟಲ್ ತೆರೆಯಿರಿ">Open the official portal</h3><p data-en="Use the button below or type bbmptax.karnataka.gov.in into your browser." data-kn="ಕೆಳಗಿನ ಬಟನ್ ಬಳಸಿ ಅಥವಾ bbmptax.karnataka.gov.in ಅನ್ನು ಬ್ರೌಸರ್‌ನಲ್ಲಿ ನಮೂದಿಸಿ.">Use the button below or type bbmptax.karnataka.gov.in into your browser.</p></div></div>
+      <div class="step"><div class="num">2</div><div><h3 data-en="Enter property identification details" data-kn="ಆಸ್ತಿ ಗುರುತಿನ ವಿವರಗಳನ್ನು ನಮೂದಿಸಿ">Enter property identification details</h3><p data-en="The portal currently asks for a 10-digit Application/PID number and any 3 consecutive letters of the owner's name as recorded." data-kn="ಪ್ರಸ್ತುತ ಪೋರ್ಟಲ್ 10 ಅಂಕಿಗಳ Application/PID ಸಂಖ್ಯೆ ಮತ್ತು ದಾಖಲೆಗಳಲ್ಲಿರುವ ಮಾಲೀಕರ ಹೆಸರಿನ ಯಾವುದೇ 3 ಸತತ ಅಕ್ಷರಗಳನ್ನು ಕೇಳುತ್ತದೆ.">The portal currently asks for a 10-digit Application/PID number and any 3 consecutive letters of the owner's name as recorded.</p></div></div>
+      <div class="step"><div class="num">3</div><div><h3 data-en="Review the property and dues" data-kn="ಆಸ್ತಿ ಮತ್ತು ತೆರಿಗೆ ಬಾಕಿ ಪರಿಶೀಲಿಸಿ">Review the property and dues</h3><p data-en="Carefully confirm the property details, assessment year and amount displayed before proceeding." data-kn="ಮುಂದುವರಿಯುವ ಮೊದಲು ಆಸ್ತಿ ವಿವರಗಳು, ಮೌಲ್ಯಮಾಪನ ವರ್ಷ ಮತ್ತು ತೋರಿಸಿರುವ ಮೊತ್ತವನ್ನು ಪರಿಶೀಲಿಸಿ.">Carefully confirm the property details, assessment year and amount displayed before proceeding.</p></div></div>
+      <div class="step"><div class="num">4</div><div><h3 data-en="Complete payment on the portal" data-kn="ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಪಾವತಿ ಪೂರ್ಣಗೊಳಿಸಿ">Complete payment on the portal</h3><p data-en="Choose an available payment method and follow the payment gateway instructions. Never share OTPs with anyone." data-kn="ಲಭ್ಯವಿರುವ ಪಾವತಿ ವಿಧಾನ ಆಯ್ಕೆಮಾಡಿ. OTP ಅನ್ನು ಯಾರೊಂದಿಗೂ ಹಂಚಿಕೊಳ್ಳಬೇಡಿ.">Choose an available payment method and follow the payment gateway instructions. Never share OTPs with anyone.</p></div></div>
+      <div class="step"><div class="num">5</div><div><h3 data-en="Save your receipt" data-kn="ರಸೀದಿ ಉಳಿಸಿಕೊಳ್ಳಿ">Save your receipt</h3><p data-en="After successful payment, download the receipt and keep the transaction reference for future use." data-kn="ಪಾವತಿ ಯಶಸ್ವಿಯಾದ ನಂತರ ರಸೀದಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ ಮತ್ತು ವ್ಯವಹಾರ ಉಲ್ಲೇಖ ಸಂಖ್ಯೆಯನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ.">After successful payment, download the receipt and keep the transaction reference for future use.</p></div></div>
+      <div class="step"><div class="num">6</div><div><h3 data-en="If something goes wrong" data-kn="ಸಮಸ್ಯೆ ಉಂಟಾದರೆ">If something goes wrong</h3><p data-en="Check Payment Status or use the Grievance section on the official portal. Avoid paying again until you verify the first transaction." data-kn="ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನ Payment Status ಅಥವಾ Grievance ವಿಭಾಗ ಪರಿಶೀಲಿಸಿ. ಮೊದಲ ವ್ಯವಹಾರ ಪರಿಶೀಲಿಸುವವರೆಗೆ ಮತ್ತೆ ಪಾವತಿಸಬೇಡಿ.">Check Payment Status or use the Grievance section on the official portal. Avoid paying again until you verify the first transaction.</p></div></div>
+    </div>
+    <div class="actions"><a class="btn primary" href="https://bbmptax.karnataka.gov.in/default.aspx" target="_blank" rel="noopener" data-en="Go to official property tax portal ↗" data-kn="ಅಧಿಕೃತ ಆಸ್ತಿ ತೆರಿಗೆ ಪೋರ್ಟಲ್‌ಗೆ ಹೋಗಿ ↗">Go to official property tax portal ↗</a></div>
+  </section>
+
+  <section id="property">
+    <div class="section-head"><small data-en="Before you begin" data-kn="ಪ್ರಾರಂಭಿಸುವ ಮೊದಲು">Before you begin</small><h2 data-en="What is a Property ID?" data-kn="ಆಸ್ತಿ ಐಡಿ ಎಂದರೇನು?">What is a Property ID?</h2><p data-en="The official portal uses property identification details to locate the correct property record." data-kn="ಸರಿಯಾದ ಆಸ್ತಿ ದಾಖಲೆಯನ್ನು ಹುಡುಕಲು ಅಧಿಕೃತ ಪೋರ್ಟಲ್ ಆಸ್ತಿ ಗುರುತಿನ ವಿವರಗಳನ್ನು ಬಳಸುತ್ತದೆ.">The official portal uses property identification details to locate the correct property record.</p></div>
+    <div class="panel">
+      <h3 data-en="Keep these details ready" data-kn="ಈ ವಿವರಗಳನ್ನು ಸಿದ್ಧವಾಗಿಡಿ">Keep these details ready</h3>
+      <ul>
+        <li data-en="Your 10-digit Application Number or PID Number." data-kn="ನಿಮ್ಮ 10 ಅಂಕಿಗಳ Application Number ಅಥವಾ PID Number.">Your 10-digit Application Number or PID Number.</li>
+        <li data-en="Any 3 consecutive letters from the owner's name exactly as recorded." data-kn="ದಾಖಲೆಗಳಲ್ಲಿರುವ ಮಾಲೀಕರ ಹೆಸರಿನ ಯಾವುದೇ 3 ಸತತ ಅಕ್ಷರಗಳು.">Any 3 consecutive letters from the owner's name exactly as recorded.</li>
+      </ul>
+      <div class="tip"><strong data-en="Where can I find it?" data-kn="ಇದನ್ನು ಎಲ್ಲಿ ಹುಡುಕಬಹುದು?">Where can I find it?</strong><br><span data-en="Check an earlier property tax application or payment receipt. If you cannot find the number, contact the relevant City Corporation through official channels. Do not enter sample details or someone else's property information." data-kn="ಹಿಂದಿನ ಆಸ್ತಿ ತೆರಿಗೆ ಅರ್ಜಿ ಅಥವಾ ಪಾವತಿ ರಸೀದಿಯಲ್ಲಿ ಪರಿಶೀಲಿಸಿ. ಸಂಖ್ಯೆ ಸಿಗದಿದ್ದರೆ ಅಧಿಕೃತ ಮಾರ್ಗಗಳ ಮೂಲಕ ಸಂಬಂಧಿಸಿದ City Corporation ಅನ್ನು ಸಂಪರ್ಕಿಸಿ. ಮಾದರಿ ಅಥವಾ ಬೇರೆಯವರ ಆಸ್ತಿ ವಿವರಗಳನ್ನು ನಮೂದಿಸಬೇಡಿ.">Check an earlier property tax application or payment receipt. If you cannot find the number, contact the relevant City Corporation through official channels. Do not enter sample details or someone else's property information.</span></div>
+    </div>
+  </section>
+
+  <section id="safety">
+    <div class="section-head"><small data-en="Stay protected" data-kn="ಸುರಕ್ಷಿತವಾಗಿರಿ">Stay protected</small><h2 data-en="A few important safety checks" data-kn="ಕೆಲವು ಮುಖ್ಯ ಸುರಕ್ಷತಾ ಪರಿಶೀಲನೆಗಳು">A few important safety checks</h2></div>
+    <div class="grid">
+      <div class="tile"><div class="ico">🔗</div><h3 data-en="Check the domain" data-kn="ವೆಬ್ ವಿಳಾಸ ಪರಿಶೀಲಿಸಿ">Check the domain</h3><p data-en="Use the official karnataka.gov.in property tax website. Be careful with look-alike links." data-kn="ಅಧಿಕೃತ karnataka.gov.in ಆಸ್ತಿ ತೆರಿಗೆ ವೆಬ್‌ಸೈಟ್ ಬಳಸಿ. ಹೋಲುವ ನಕಲಿ ಲಿಂಕ್‌ಗಳ ಬಗ್ಗೆ ಎಚ್ಚರಿಕೆ ವಹಿಸಿ.">Use the official karnataka.gov.in property tax website. Be careful with look-alike links.</p></div>
+      <div class="tile"><div class="ico">🔐</div><h3 data-en="Protect private details" data-kn="ಖಾಸಗಿ ವಿವರಗಳನ್ನು ರಕ್ಷಿಸಿ">Protect private details</h3><p data-en="Never share your OTP, card PIN, password or banking credentials with another person." data-kn="OTP, ಕಾರ್ಡ್ PIN, ಪಾಸ್‌ವರ್ಡ್ ಅಥವಾ ಬ್ಯಾಂಕಿಂಗ್ ವಿವರಗಳನ್ನು ಯಾರೊಂದಿಗೂ ಹಂಚಿಕೊಳ್ಳಬೇಡಿ.">Never share your OTP, card PIN, password or banking credentials with another person.</p></div>
+      <div class="tile"><div class="ico">🧾</div><h3 data-en="Keep proof of payment" data-kn="ಪಾವತಿ ದಾಖಲೆ ಉಳಿಸಿ">Keep proof of payment</h3><p data-en="Download the official receipt and note the transaction ID after successful payment." data-kn="ಪಾವತಿ ಯಶಸ್ವಿಯಾದ ನಂತರ ಅಧಿಕೃತ ರಸೀದಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ ಮತ್ತು Transaction ID ಉಳಿಸಿ.">Download the official receipt and note the transaction ID after successful payment.</p></div>
+    </div>
+  </section>
+
+  <section id="qr">
+    <div class="section-head"><small data-en="For your project demonstration" data-kn="ಯೋಜನೆಯ ಪ್ರದರ್ಶನಕ್ಕಾಗಿ">For your project demonstration</small><h2 data-en="Create a QR code for EasyTax" data-kn="EasyTax ಗಾಗಿ QR ಕೋಡ್ ರಚಿಸಿ">Create a QR code for EasyTax</h2><p data-en="After publishing this website, paste its public URL below to create a QR code that opens EasyTax on a phone." data-kn="ಈ ವೆಬ್‌ಸೈಟ್ ಪ್ರಕಟಿಸಿದ ನಂತರ ಅದರ ಸಾರ್ವಜನಿಕ URL ಅನ್ನು ಕೆಳಗೆ ಅಂಟಿಸಿ. QR ಕೋಡ್ ಫೋನ್‌ನಲ್ಲಿ EasyTax ತೆರೆಯುತ್ತದೆ.">After publishing this website, paste its public URL below to create a QR code that opens EasyTax on a phone.</p></div>
+    <div class="panel">
+      <label for="siteUrl"><strong data-en="Published EasyTax website URL" data-kn="ಪ್ರಕಟಿಸಿದ EasyTax ವೆಬ್‌ಸೈಟ್ URL">Published EasyTax website URL</strong></label>
+      <input class="field" id="siteUrl" type="url" placeholder="https://yourname.github.io/easytax/" />
+      <div class="actions"><button class="btn primary" onclick="makeQR()" data-en="Generate QR code" data-kn="QR ಕೋಡ್ ರಚಿಸಿ">Generate QR code</button></div>
+      <div id="qrResult" class="qrbox hidden" style="margin-top:20px"><img id="qrImage" alt="EasyTax QR code"><div><strong data-en="Scan to open EasyTax" data-kn="EasyTax ತೆರೆಯಲು ಸ್ಕ್ಯಾನ್ ಮಾಡಿ">Scan to open EasyTax</strong><p class="small" id="qrText"></p><a id="qrDownload" class="btn secondary" download="easytax-qr.png" data-en="Download QR image" data-kn="QR ಚಿತ್ರ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ">Download QR image</a></div></div>
+      <p class="small" data-en="Note: A QR code cannot open a file that exists only on your laptop. Publish the website first, then generate the QR code using its public link." data-kn="ಸೂಚನೆ: ನಿಮ್ಮ ಲ್ಯಾಪ್‌ಟಾಪ್‌ನಲ್ಲಿರುವ ಫೈಲ್ ಮಾತ್ರ QR ಕೋಡ್ ಮೂಲಕ ತೆರೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ. ಮೊದಲು ವೆಬ್‌ಸೈಟ್ ಪ್ರಕಟಿಸಿ, ನಂತರ ಅದರ ಸಾರ್ವಜನಿಕ ಲಿಂಕ್ ಬಳಸಿ QR ರಚಿಸಿ.">Note: A QR code cannot open a file that exists only on your laptop. Publish the website first, then generate the QR code using its public link.</p>
+    </div>
+  </section>
+</main>
+<footer>
+  <strong>EasyTax</strong> · <span data-en="A student community project prototype" data-kn="ವಿದ್ಯಾರ್ಥಿ ಸಮುದಾಯ ಯೋಜನೆಯ ಮಾದರಿ">A student community project prototype</span><br>
+  <span data-en="Independent guidance only. Not affiliated with or operated by the Government of Karnataka." data-kn="ಸ್ವತಂತ್ರ ಮಾರ್ಗದರ್ಶನ ಮಾತ್ರ. ಕರ್ನಾಟಕ ಸರ್ಕಾರದ ಅಧಿಕೃತ ಸೇವೆಯಲ್ಲ.">Independent guidance only. Not affiliated with or operated by the Government of Karnataka.</span><br>
+  <a style="color:#f0bd62" href="https://bbmptax.karnataka.gov.in/default.aspx" target="_blank" rel="noopener">Official Government of Karnataka Property Tax Portal</a>
+</footer>
+<script>
+let kannada=false;
+function toggleLang(){
+  kannada=!kannada; document.documentElement.lang=kannada?'kn':'en';
+  document.querySelectorAll('[data-en]').forEach(el=>{el.innerHTML=kannada?el.dataset.kn:el.dataset.en});
+  document.getElementById('langBtn').textContent=kannada?'English':'ಕನ್ನಡ';
+}
+function makeQR(){
+  const input=document.getElementById('siteUrl').value.trim();
+  try{
+    const u=new URL(input);
+    if(!['http:','https:'].includes(u.protocol)) throw new Error();
+    const img='https://api.qrserver.com/v1/create-qr-code/?size=300x300&data='+encodeURIComponent(u.href);
+    document.getElementById('qrImage').src=img;
+    document.getElementById('qrDownload').href=img;
+    document.getElementById('qrText').textContent=u.href;
+    document.getElementById('qrResult').classList.remove('hidden');
+  }catch(e){alert('Please enter a valid published website URL starting with https://');}
+}
+</script>
+</body>
+</html>

@@ -17,16 +17,17 @@ section{margin:34px 0}.section-head{margin-bottom:17px}.section-head small{color
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.tile,.panel,.step{background:white;border:1px solid var(--line);border-radius:17px;padding:20px}.tile .ico{font-size:1.7rem}.tile h3{margin:8px 0 4px}.tile p{margin:0;color:var(--muted);font-size:.92rem}
 .panel{padding:24px}.steps{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}.step{display:flex;gap:13px}.num{flex:0 0 34px;height:34px;border-radius:50%;background:var(--mint);color:var(--green);display:grid;place-items:center;font-weight:850}.step h3{margin:0 0 4px;font-size:1rem}.step p{margin:0;color:var(--muted);font-size:.91rem}
 .tip{background:var(--mint);border-radius:14px;padding:16px 18px;margin-top:14px}.tip strong{color:var(--green)}
+.checklist{display:grid;gap:12px;margin:16px 0}.checkrow{display:flex;gap:11px;align-items:flex-start;background:#f8fbf9;border:1px solid var(--line);padding:13px;border-radius:12px}.checkrow input{width:19px;height:19px;margin-top:3px;accent-color:var(--green2)}.result{padding:15px;border-radius:12px;background:var(--mint);margin-top:14px;color:var(--green);font-weight:650}.faq-list{display:grid;gap:10px}.faq-list details{background:white;border:1px solid var(--line);border-radius:13px;padding:15px 18px}.faq-list summary{font-weight:750;cursor:pointer;color:var(--green)}.faq-list details p{color:var(--muted);margin:10px 0 0}.issue-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}
 .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}.field{width:100%;padding:12px;border:1px solid #ccd8d1;border-radius:10px;font:inherit;margin:8px 0}.qrbox{display:flex;gap:24px;align-items:center;flex-wrap:wrap}.qrbox img{width:170px;height:170px;border:8px solid white;box-shadow:0 2px 14px #0001}.small{font-size:.84rem;color:var(--muted)}
 footer{background:#102f2a;color:#d6e5df;margin-top:50px;padding:28px 22px;text-align:center;font-size:.88rem}
 a{color:var(--green2)}.hidden{display:none!important}
-@media(max-width:720px){header{position:static}nav a{display:none}.hero{grid-template-columns:1fr}.hero-art{display:none}.grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.hero h1{letter-spacing:-1px}}
+@media(max-width:720px){header{position:static}nav a{display:none}.hero{grid-template-columns:1fr}.hero-art{display:none}.grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.issue-grid{grid-template-columns:1fr}.hero h1{letter-spacing:-1px}}
 </style>
 </head>
 <body>
 <header>
   <div class="brand">Easy<span>Tax</span> <span style="color:#d8e9e1;font-size:.72rem;font-weight:500">BENGALURU</span></div>
-  <nav><a href="#guide" data-en="Payment guide" data-kn="ಪಾವತಿ ಮಾರ್ಗದರ್ಶಿ">Payment guide</a><a href="#property" data-en="Property ID" data-kn="ಆಸ್ತಿ ಐಡಿ">Property ID</a><a href="#safety" data-en="Safety" data-kn="ಸುರಕ್ಷತೆ">Safety</a></nav>
+  <nav><a href="#guide" data-en="Payment guide" data-kn="ಪಾವತಿ ಮಾರ್ಗದರ್ಶಿ">Payment guide</a><a href="#property" data-en="Property ID" data-kn="ಆಸ್ತಿ ಐಡಿ">Property ID</a><a href="#safety" data-en="Safety" data-kn="ಸುರಕ್ಷತೆ">Safety</a><a href="#help" data-en="Help" data-kn="ಸಹಾಯ">Help</a></nav>
   <button class="lang" id="langBtn" onclick="toggleLang()">ಕನ್ನಡ</button>
 </header>
 <main>
@@ -48,6 +49,31 @@ a{color:var(--green2)}.hidden{display:none!important}
       <a class="tile" href="#guide" style="text-decoration:none;color:inherit"><div class="ico">🧾</div><h3 data-en="How to pay" data-kn="ಹೇಗೆ ಪಾವತಿಸಬೇಕು">How to pay</h3><p data-en="Follow the online payment journey step by step." data-kn="ಆನ್‌ಲೈನ್ ಪಾವತಿಯ ಹಂತಗಳನ್ನು ಅನುಸರಿಸಿ.">Follow the online payment journey step by step.</p></a>
       <a class="tile" href="#property" style="text-decoration:none;color:inherit"><div class="ico">🔎</div><h3 data-en="Find your Property ID" data-kn="ಆಸ್ತಿ ಐಡಿ ಹುಡುಕಿ">Find your Property ID</h3><p data-en="Know which details the official portal asks for." data-kn="ಅಧಿಕೃತ ಪೋರ್ಟಲ್ ಕೇಳುವ ವಿವರಗಳನ್ನು ತಿಳಿಯಿರಿ.">Know which details the official portal asks for.</p></a>
       <a class="tile" href="#safety" style="text-decoration:none;color:inherit"><div class="ico">🛡️</div><h3 data-en="Pay safely" data-kn="ಸುರಕ್ಷಿತ ಪಾವತಿ">Pay safely</h3><p data-en="Check the website and keep your receipt." data-kn="ವೆಬ್‌ಸೈಟ್ ಪರಿಶೀಲಿಸಿ, ರಸೀದಿ ಉಳಿಸಿಕೊಳ್ಳಿ.">Check the website and keep your receipt.</p></a>
+    </div>
+  </section>
+
+  <section id="ready">
+    <div class="section-head"><small data-en="Quick self-check" data-kn="ತ್ವರಿತ ಪರಿಶೀಲನೆ">Quick self-check</small><h2 data-en="Am I ready to pay?" data-kn="ಪಾವತಿಗೆ ನಾನು ಸಿದ್ಧನೇ?">Am I ready to pay?</h2><p data-en="Use this private checklist before opening the government portal. Your answers stay on this page and are not sent anywhere." data-kn="ಸರ್ಕಾರಿ ಪೋರ್ಟಲ್ ತೆರೆಯುವ ಮೊದಲು ಈ ಪರಿಶೀಲನಾ ಪಟ್ಟಿಯನ್ನು ಬಳಸಿ. ನಿಮ್ಮ ಉತ್ತರಗಳು ಈ ಪುಟದಲ್ಲೇ ಇರುತ್ತವೆ; ಎಲ್ಲಿಗೂ ಕಳುಹಿಸಲಾಗುವುದಿಲ್ಲ.">Use this private checklist before opening the government portal. Your answers stay on this page and are not sent anywhere.</p></div>
+    <div class="panel">
+      <div class="checklist">
+        <label class="checkrow"><input type="checkbox" class="ready-check"><span><strong data-en="I have the 10-digit Application Number / PID." data-kn="ನನ್ನ ಬಳಿ 10 ಅಂಕಿಗಳ Application Number / PID ಇದೆ.">I have the 10-digit Application Number / PID.</strong><br><span class="small" data-en="Check an earlier property tax application or receipt." data-kn="ಹಿಂದಿನ ಆಸ್ತಿ ತೆರಿಗೆ ಅರ್ಜಿ ಅಥವಾ ರಸೀದಿ ಪರಿಶೀಲಿಸಿ.">Check an earlier property tax application or receipt.</span></span></label>
+        <label class="checkrow"><input type="checkbox" class="ready-check"><span><strong data-en="I know the owner's name exactly as recorded." data-kn="ದಾಖಲೆಯಲ್ಲಿರುವ ಮಾಲೀಕರ ಹೆಸರು ನನಗೆ ತಿಳಿದಿದೆ.">I know the owner's name exactly as recorded.</strong><br><span class="small" data-en="The portal instructions shown in this guide refer to any 3 consecutive letters." data-kn="ಈ ಮಾರ್ಗದರ್ಶಿಯಲ್ಲಿನ ಪೋರ್ಟಲ್ ಸೂಚನೆಗಳು ಯಾವುದೇ 3 ಸತತ ಅಕ್ಷರಗಳನ್ನು ಉಲ್ಲೇಖಿಸುತ್ತವೆ.">The portal instructions shown in this guide refer to any 3 consecutive letters.</span></span></label>
+        <label class="checkrow"><input type="checkbox" class="ready-check"><span><strong data-en="I can review the property details and assessment year carefully." data-kn="ಆಸ್ತಿ ವಿವರಗಳು ಮತ್ತು ಮೌಲ್ಯಮಾಪನ ವರ್ಷವನ್ನು ಪರಿಶೀಲಿಸಲು ನನಗೆ ಸಾಧ್ಯ.">I can review the property details and assessment year carefully.</strong></span></label>
+        <label class="checkrow"><input type="checkbox" class="ready-check"><span><strong data-en="I have a secure internet connection and access to my chosen payment method." data-kn="ನನ್ನ ಬಳಿ ಸುರಕ್ಷಿತ ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕ ಮತ್ತು ಪಾವತಿ ವಿಧಾನ ಲಭ್ಯವಿದೆ.">I have a secure internet connection and access to my chosen payment method.</strong></span></label>
+      </div>
+      <button class="btn primary" type="button" onclick="checkReadiness()" data-en="Check my readiness" data-kn="ನನ್ನ ಸಿದ್ಧತೆ ಪರಿಶೀಲಿಸಿ">Check my readiness</button>
+      <div id="readyResult" class="result" aria-live="polite" data-en="Tick the statements that apply, then select Check my readiness." data-kn="ನಿಮಗೆ ಅನ್ವಯಿಸುವ ಅಂಶಗಳನ್ನು ಗುರುತಿಸಿ, ನಂತರ ಸಿದ್ಧತೆ ಪರಿಶೀಲಿಸಿ ಆಯ್ಕೆಮಾಡಿ.">Tick the statements that apply, then select Check my readiness.</div>
+      <p class="small" data-en="Do not type or share your PID, owner's name, OTP, card number or password on EasyTax." data-kn="ನಿಮ್ಮ PID, ಮಾಲೀಕರ ಹೆಸರು, OTP, ಕಾರ್ಡ್ ಸಂಖ್ಯೆ ಅಥವಾ ಪಾಸ್‌ವರ್ಡ್ ಅನ್ನು EasyTax ನಲ್ಲಿ ನಮೂದಿಸಬೇಡಿ ಅಥವಾ ಹಂಚಿಕೊಳ್ಳಬೇಡಿ.">Do not type or share your PID, owner's name, OTP, card number or password on EasyTax.</p>
+    </div>
+  </section>
+
+  <section id="help">
+    <div class="section-head"><small data-en="Help centre" data-kn="ಸಹಾಯ ಕೇಂದ್ರ">Help centre</small><h2 data-en="Common questions and problems" data-kn="ಸಾಮಾನ್ಯ ಪ್ರಶ್ನೆಗಳು ಮತ್ತು ಸಮಸ್ಯೆಗಳು">Common questions and problems</h2><p data-en="Simple guidance for situations residents may face. For account-specific issues, use the official portal's support or grievance options." data-kn="ನಿವಾಸಿಗಳು ಎದುರಿಸಬಹುದಾದ ಸಂದರ್ಭಗಳಿಗೆ ಸರಳ ಮಾರ್ಗದರ್ಶನ. ಖಾತೆ ಸಂಬಂಧಿತ ಸಮಸ್ಯೆಗಳಿಗೆ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನ ಸಹಾಯ ಅಥವಾ ದೂರು ಆಯ್ಕೆಗಳನ್ನು ಬಳಸಿ.">Simple guidance for situations residents may face. For account-specific issues, use the official portal's support or grievance options.</p></div>
+    <div class="faq-list">
+      <details><summary data-en="Where can I find my PID / Application Number?" data-kn="ನನ್ನ PID / Application Number ಎಲ್ಲಿ ಸಿಗುತ್ತದೆ?">Where can I find my PID / Application Number?</summary><p data-en="Look at an earlier property tax application or payment receipt. If it is unavailable, contact the relevant City Corporation through its official channels. Do not guess the number." data-kn="ಹಿಂದಿನ ಆಸ್ತಿ ತೆರಿಗೆ ಅರ್ಜಿ ಅಥವಾ ಪಾವತಿ ರಸೀದಿಯಲ್ಲಿ ನೋಡಿ. ಸಿಗದಿದ್ದರೆ ಅಧಿಕೃತ ಮಾರ್ಗಗಳ ಮೂಲಕ ಸಂಬಂಧಿಸಿದ City Corporation ಅನ್ನು ಸಂಪರ್ಕಿಸಿ. ಸಂಖ್ಯೆಯನ್ನು ಊಹಿಸಿ ನಮೂದಿಸಬೇಡಿ.">Look at an earlier property tax application or payment receipt. If it is unavailable, contact the relevant City Corporation through its official channels. Do not guess the number.</p></details>
+      <details><summary data-en="My property details are not appearing. What should I do?" data-kn="ನನ್ನ ಆಸ್ತಿ ವಿವರಗಳು ಕಾಣಿಸುತ್ತಿಲ್ಲ. ಏನು ಮಾಡಬೇಕು?">My property details are not appearing. What should I do?</summary><p data-en="Recheck the Application/PID number and the owner's name spelling against your records. If the details still do not appear, stop and contact the official support channel. Do not enter another person's property details." data-kn="ನಿಮ್ಮ ದಾಖಲೆಗಳೊಂದಿಗೆ Application/PID ಸಂಖ್ಯೆ ಮತ್ತು ಮಾಲೀಕರ ಹೆಸರಿನ ಕಾಗುಣಿತವನ್ನು ಮರುಪರಿಶೀಲಿಸಿ. ಇನ್ನೂ ಕಾಣಿಸದಿದ್ದರೆ ನಿಲ್ಲಿಸಿ ಅಧಿಕೃತ ಸಹಾಯವಾಣಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ. ಬೇರೆಯವರ ಆಸ್ತಿ ವಿವರಗಳನ್ನು ನಮೂದಿಸಬೇಡಿ.">Recheck the Application/PID number and the owner's name spelling against your records. If the details still do not appear, stop and contact the official support channel. Do not enter another person's property details.</p></details>
+      <details><summary data-en="Money was deducted, but I cannot see a receipt." data-kn="ಹಣ ಕಡಿತವಾಗಿದೆ, ಆದರೆ ರಸೀದಿ ಕಾಣುತ್ತಿಲ್ಲ.">Money was deducted, but I cannot see a receipt.</summary><p data-en="Do not immediately pay again. Save the bank message and transaction reference, check Payment Status on the official portal, and follow its grievance/support process if the status is unclear." data-kn="ತಕ್ಷಣ ಮತ್ತೆ ಪಾವತಿಸಬೇಡಿ. ಬ್ಯಾಂಕ್ ಸಂದೇಶ ಮತ್ತು ವ್ಯವಹಾರ ಉಲ್ಲೇಖವನ್ನು ಉಳಿಸಿ, ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ Payment Status ಪರಿಶೀಲಿಸಿ. ಸ್ಥಿತಿ ಸ್ಪಷ್ಟವಿಲ್ಲದಿದ್ದರೆ ದೂರು/ಸಹಾಯ ಪ್ರಕ್ರಿಯೆ ಅನುಸರಿಸಿ.">Do not immediately pay again. Save the bank message and transaction reference, check Payment Status on the official portal, and follow its grievance/support process if the status is unclear.</p></details>
+      <details><summary data-en="How do I know the payment is complete?" data-kn="ಪಾವತಿ ಪೂರ್ಣಗೊಂಡಿದೆಯೇ ಎಂದು ಹೇಗೆ ತಿಳಿಯುವುದು?">How do I know the payment is complete?</summary><p data-en="Check the transaction status on the official portal and download the official receipt when it is available. Keep the receipt and transaction reference safely." data-kn="ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ವ್ಯವಹಾರದ ಸ್ಥಿತಿ ಪರಿಶೀಲಿಸಿ; ಲಭ್ಯವಾದಾಗ ಅಧಿಕೃತ ರಸೀದಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ. ರಸೀದಿ ಮತ್ತು ವ್ಯವಹಾರ ಉಲ್ಲೇಖವನ್ನು ಸುರಕ್ಷಿತವಾಗಿ ಉಳಿಸಿ.">Check the transaction status on the official portal and download the official receipt when it is available. Keep the receipt and transaction reference safely.</p></details>
     </div>
   </section>
 
@@ -107,6 +133,16 @@ function toggleLang(){
   kannada=!kannada; document.documentElement.lang=kannada?'kn':'en';
   document.querySelectorAll('[data-en]').forEach(el=>{el.innerHTML=kannada?el.dataset.kn:el.dataset.en});
   document.getElementById('langBtn').textContent=kannada?'English':'ಕನ್ನಡ';
+}
+function checkReadiness(){
+  const checks=[...document.querySelectorAll('.ready-check')];
+  const count=checks.filter(c=>c.checked).length;
+  const box=document.getElementById('readyResult');
+  if(count===checks.length){
+    box.textContent=kannada?'ನೀವು ಸಿದ್ಧರಾಗಿರುವಂತೆ ಕಾಣುತ್ತದೆ. ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ವಿವರಗಳನ್ನು ಮತ್ತೊಮ್ಮೆ ಪರಿಶೀಲಿಸಿ.':'You appear ready to proceed. Verify every detail again on the official portal before paying.';
+  }else{
+    box.textContent=kannada?`${checks.length-count} ಅಂಶ(ಗಳು) ಇನ್ನೂ ಪರಿಶೀಲಿಸಬೇಕಿದೆ. ಮೊದಲು ಅಗತ್ಯ ವಿವರಗಳನ್ನು ಸಿದ್ಧಪಡಿಸಿ.`:`${checks.length-count} item(s) still need attention. Gather the missing information before continuing.`;
+  }
 }
 function makeQR(){
   const input=document.getElementById('siteUrl').value.trim();
